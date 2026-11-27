@@ -28,7 +28,7 @@ export default async function MyPostsPage({ searchParams }: { searchParams: Prom
   return <>
     <div className="page-heading"><div><h1>Tin đăng của tôi</h1><p className="muted">Đăng tin mới và theo dõi việc tìm lại đồ của bạn.</p></div></div>
     <div className="member-grid">
-      <section className="panel composer-panel"><div className="section-heading"><h2>Đăng tin mới</h2></div><PostForm action={createPostAction} /></section>
+      <section className="panel composer-panel"><div className="section-heading"><div><h2>Đăng tin mới</h2><p className="muted">Một vài thông tin để món đồ về đúng người.</p></div></div><PostForm action={createPostAction} /></section>
       <section className="panel table-panel own-posts-panel">
         <div className="section-heading"><h2>Tin của bạn</h2></div>
         <form action="/my-posts" method="get" className="own-filter"><div className="field"><label htmlFor="status">Trạng thái</label><select id="status" name="status" defaultValue={status ?? ''}><option value="">Tất cả</option><option value="pending">Chờ duyệt</option><option value="approved">Đang hiển thị</option><option value="hidden">Đã ẩn</option></select></div><button className="button button-secondary" type="submit">Lọc</button></form>

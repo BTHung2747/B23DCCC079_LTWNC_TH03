@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { formatDate, formatTime } from '@/lib/dinh-dang';
 import { getPublicPost, listPublicPosts } from '@/lib/tin-dang';
+import MinhHoaDoVat from '@/components/minh-hoa-do-vat';
 
 export const revalidate = 30;
 type Props = { params: Promise<{ id: string }> };
@@ -38,7 +39,7 @@ export default async function PostDetailPage({ params }: Props) {
   return <>
     <nav aria-label="Đường dẫn" className="breadcrumbs"><Link href="/">Trang chủ</Link><span>/</span><Link href="/posts">Tin đăng</Link><span>/</span><span>Chi tiết tin</span></nav>
     <article className="post-detail panel">
-      <div className="detail-title"><div className="detail-meta"><span className={`kind-label${post.kind === 'Nhặt được' ? ' is-found' : ''}`}>{post.kind}</span><span className="post-reference">Tin #{post.id}</span></div><h1>{post.title}</h1><p className="timestamp">Cập nhật lúc: {formatTime()}</p></div>
+      <div className="detail-intro"><div className="detail-art"><MinhHoaDoVat category={post.category} /></div><div className="detail-title"><div className="detail-meta"><span className={`kind-label${post.kind === 'Nhặt được' ? ' is-found' : ''}`}>{post.kind}</span><span className="post-reference">Tin #{post.id}</span></div><h1>{post.title}</h1><p className="timestamp">Cập nhật lúc: {formatTime()}</p></div></div>
       <dl className="post-facts">
         <div><dt>Loại tin:</dt><dd>{post.kind}</dd></div>
         <div><dt>Danh mục:</dt><dd>{post.category}</dd></div>

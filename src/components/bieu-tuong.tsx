@@ -1,4 +1,4 @@
-type IconName = 'home' | 'posts' | 'mine' | 'admin' | 'search' | 'plus' | 'menu' | 'close';
+type IconName = 'home' | 'posts' | 'mine' | 'admin' | 'search' | 'plus' | 'menu' | 'close' | 'pin' | 'calendar' | 'check';
 
 const PATHS: Record<IconName, string> = {
   home: 'm3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9',
@@ -9,6 +9,9 @@ const PATHS: Record<IconName, string> = {
   plus: 'M12 5v14M5 12h14',
   menu: 'M4 6h16M4 12h16M4 18h16',
   close: 'm6 6 12 12M6 18 18 6',
+  pin: 'M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z',
+  calendar: 'M4 5h16v16H4zM8 3v4m8-4v4M4 10h16M8 14h2m4 0h2m-8 3h2',
+  check: 'm5 12 4 4L19 6',
 };
 
 export default function BieuTuong({ name, size = 20 }: { name: IconName; size?: number }) {

@@ -71,7 +71,7 @@ Hàm danh sách công khai là `listPublicPosts`. Tên hàm nghiệp vụ đư�
 
 ## Giao diện
 
-Áp dụng skill `design-taste-frontend`, hướng app **Accent ladder**, seed `671851761`; giữ phông Geist và màu đỏ PTIT. Menu bên trái ở màn hình lớn, menu thu gọn ở máy tính bảng và điện thoại. Trang chủ trả lời câu hỏi “Đã có tin về món đồ của mình chưa?” bằng tìm kiếm, số lượng có thể bấm để lọc và danh sách tin thực tế. Các nhãn loại tin và trạng thái phân biệt bằng cả chữ lẫn màu. Bảng trên điện thoại hiển thị thành các dòng xếp gọn, vẫn giữ đủ dữ liệu và thao tác. Dữ liệu mẫu giữ nguyên từ đề bài.
+Áp dụng skill `design-taste-frontend`, hướng app **Accent ladder**, seed `1870840639`; giữ phông Geist và màu đỏ PTIT. Bố cục bảng tin cộng đồng dùng điều hướng ngang, menu thu gọn trên máy tính bảng và điện thoại. Trang chủ có tìm kiếm chính, minh họa đồ dùng sinh viên, số lượng có thể bấm để lọc và sáu thẻ tin từ dữ liệu thực tế. Hình SVG trong `minh-hoa-do-vat.tsx` là minh họa theo danh mục, không phải ảnh đồ vật do người đăng cung cấp. Hình thu nhỏ trong bảng là biểu diễn món đồ, không phải icon trang trí số liệu. Các nhãn loại tin và trạng thái phân biệt bằng cả chữ lẫn màu. Bảng trên điện thoại xếp gọn từng dòng, giữ đủ dữ liệu và thao tác. Dữ liệu mẫu giữ nguyên từ đề bài.
 
 ## Kiểm thử
 
