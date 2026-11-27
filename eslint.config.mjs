@@ -11,6 +11,8 @@ const eslintConfig = defineConfig([
     ".next/**",
     "out/**",
     "build/**",
+    "coverage/**",
+    ".taste-skill/**",
     "next-env.d.ts",
   ]),
 ]);

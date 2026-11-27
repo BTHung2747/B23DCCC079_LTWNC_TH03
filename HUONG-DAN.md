@@ -7,8 +7,9 @@ Bài thực hành TH03: Next.js 16 App Router, TypeScript, Auth.js Credentials/J
 Yêu cầu Node.js từ 22.12 trở lên và npm.
 
 ```powershell
-cd D:\TH-ltw\found
-npm install
+git clone https://github.com/BTHung2747/B23DCCC079_LTWNC_TH03.git
+cd B23DCCC079_LTWNC_TH03
+npm ci
 Copy-Item .env.example .env.local
 node -e "const fs=require('fs');fs.writeFileSync('.env.local','AUTH_SECRET='+require('crypto').randomBytes(32).toString('base64')+'\n')"
 npm run dev
@@ -94,4 +95,6 @@ Các luồng tự kiểm tra nên chạy với dữ liệu ban đầu riêng (kh
 
 ## Nộp bài
 
-Đổi tên repository thành `<Mã sinh viên>_LTWNC_TH03`, để public trên GitHub. Lưu các phần với thông điệp commit `Phan 1`, `Phan 2`, `Phan 3`, `Phan 4`. Chạy build và test thành công, cập nhật `coverage.png` trước khi nộp. Chưa có mã sinh viên nên dự án giữ tên thư mục `found`.
+Repository public: [B23DCCC079_LTWNC_TH03](https://github.com/BTHung2747/B23DCCC079_LTWNC_TH03), mã sinh viên `B23DCCC079`. Lịch sử có đủ các commit `Phan 1`, `Phan 2`, `Phan 3`, `Phan 4`. Thư mục làm việc cục bộ có thể giữ tên `found`; cấu trúc mã nguồn nằm ngay tại gốc repository.
+
+Kết quả rà soát ngày 27/11/2026: 8 file kiểm thử, 62 test đạt; lint và build production đạt. Bốn file bắt buộc đều đạt 100% Lines. Xem [đối chiếu đề bài](DOI-CHIEU-DE-BAI.md) và ảnh báo cáo mới nhất tại `coverage.png`.
